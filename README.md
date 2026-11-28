@@ -42,5 +42,3 @@ This is a learning project using historical data from 2008–2010. The contact-p
 └── README.md
 ```
 
-## Author
-Add your name and LinkedIn/GitHub profile here before publishing.
